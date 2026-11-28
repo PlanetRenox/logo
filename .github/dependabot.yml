@@ -1,0 +1,15 @@
+version: 2
+updates:
+  - package-ecosystem: bun
+    directories:
+      - "/designs/planet-in-progress/versions/gray"
+      - "/designs/planet-in-progress/versions/tiles"
+    schedule:
+      interval: cron
+      cronjob: "17 9 1,15 * *"
+    cooldown:
+      default-days: 14
+    groups:
+      bun-patch:
+        update-types:
+          - patch
