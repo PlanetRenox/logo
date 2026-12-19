@@ -15,10 +15,10 @@ bun run build
 
 | file | what |
 | --- | --- |
-| `logo-dark.svg` / `logo-dark.png` | sphere + wordmark on navy |
+| `logo-dark.svg` / `logo-dark.png` | sphere + wordmark on black |
 | `logo-light.svg` / `logo-light.png` | sphere + wordmark on off-white |
 | `mark.svg` / `mark.png` | sphere only, transparent, works on light and dark |
-| `zoom-dark.svg` / `zoom-dark.png` | no text, planet fills a square, on navy |
+| `zoom-dark.svg` / `zoom-dark.png` | no text, planet fills a square, on black |
 | `zoom-light.svg` / `zoom-light.png` | no text, planet fills a square, on off-white |
 | `zoom-transparent.svg` / `zoom-transparent.png` | no text, planet fills a square, transparent |
 
