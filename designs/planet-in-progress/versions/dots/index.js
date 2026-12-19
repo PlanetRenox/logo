@@ -84,7 +84,7 @@ const word = (text, size, track, y) => {
 const wordmark = word('RENOX', 124, .16, 985)
 
 const THEMES = {
-  dark: { bg: '#0b0a24', ink: '#ffffff', wire: '#8c95ff', ghost: '#5b63d9', back: .28 },
+  dark: { bg: '#000000', ink: '#ffffff', wire: '#8c95ff', ghost: '#5b63d9', back: .28 },
   light: { bg: '#f5f4ff', ink: '#16123f', wire: '#4a4fd1', ghost: '#8d92e8', back: .16 },
   transparent: { wire: '#6f78f2', ghost: '#7f86e6', back: .2 },
 }
