@@ -1,0 +1,14 @@
+{
+  "name": "planet-in-progress-dots",
+  "private": true,
+  "type": "module",
+  "description": "A planet still being built, as a halftone of dots: laid dots on one side, bare pinholes on the other",
+  "scripts": {
+    "build": "bun index.js"
+  },
+  "dependencies": {
+    "@fontsource/google-sans-flex": "5.3.2",
+    "@resvg/resvg-js": "2.6.2",
+    "opentype.js": "2.0.0"
+  }
+}
