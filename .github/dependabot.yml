@@ -2,6 +2,7 @@ version: 2
 updates:
   - package-ecosystem: bun
     directories:
+      - "/designs/planet-in-progress/versions/dots"
       - "/designs/planet-in-progress/versions/gray"
       - "/designs/planet-in-progress/versions/tiles"
     schedule:
